@@ -2,7 +2,7 @@
 
 # India-Can-Stage
 
-![Visitors](https://komarev.com)
+![Repository Views](https://hits.sh/github.com/brsaran/IndiaCanStage.svg?style=flat&label=Repo%20Views&color=blue)
 
 **India-Can-Stage** is a low-resource oriented digital cancer staging platform developed to support standardized cancer staging for **hospital-based and population-based cancer registries** and to aid **clinical decision-making** in India and similar LMIC settings.
 
