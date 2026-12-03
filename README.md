@@ -1,4 +1,4 @@
-![Visitors](https://hitscounter.dev)
+![Visitors](https://komarev.com)
 
 # India-Can-Stage
 
