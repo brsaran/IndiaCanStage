@@ -1,3 +1,5 @@
+![Visitors](https://hitscounter.dev)
+
 # India-Can-Stage
 
 **India-Can-Stage** is a low-resource oriented digital cancer staging platform developed to support standardized cancer staging for **hospital-based and population-based cancer registries** and to aid **clinical decision-making** in India and similar LMIC settings.
